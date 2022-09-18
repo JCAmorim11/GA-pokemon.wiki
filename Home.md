@@ -1,36 +1,34 @@
 Aqui vão ter links para coisas do meu tcc vulgo algoritmos genéticos aplicados a pokemon
 
-Esse projeto é baseado na edição do jogo lançada em 2002 ([[Pokemon Ruby, Sapphire, Emerald](https://pokemon.fandom.com/wiki/Pok%C3%A9mon_Ruby_and_Sapphire_Version)](https://pokemon.fandom.com/wiki/Pok%C3%A9mon_Ruby_and_Sapphire_Version)) , conhecida como a terceira geração de pokemon.
+Esse projeto é baseado na edição do jogo lançada em 2002 ([Pokemon Ruby, Sapphire, Emerald](https://pokemon.fandom.com/wiki/Pok%C3%A9mon_Ruby_and_Sapphire_Version)) , conhecida como a terceira geração de pokemon.
 
 #TCC# 
 
 ## PROJETO:
 
-      **GitHub**:  [https://github.com/JCAmorim11/GA-pokemon](https://github.com/JCAmorim11/GA-pokemon)                     
+- **GitHub*:  [https://github.com/JCAmorim11/GA-pokemon](https://github.com/JCAmorim11/GA-pokemon)                     
 
-      **API UTILIZADA:** [https://pokeapi.co/docs/v2](https://pokeapi.co/docs/v2)
+- **API UTILIZADA:** [https://pokeapi.co/docs/v2](https://pokeapi.co/docs/v2)
 
-      **Biblioteca de suporte**: [https://pokeapi.github.io/pokepy/](https://pokeapi.github.io/pokepy/)                    
+- **Biblioteca de suporte**: [https://pokeapi.github.io/pokepy/](https://pokeapi.github.io/pokepy/)                    
 
-      **Linguagem escolhida:** Python 3.9
+- **Linguagem escolhida:** Python 3.9
 
-[[Desafio Proposto](https://www.notion.so/Desafio-Proposto-ee033ed525604c5ca4985d855fdd2131)](https://www.notion.so/Desafio-Proposto-ee033ed525604c5ca4985d855fdd2131)
+[Desafio Proposto](https://www.notion.so/Desafio-Proposto-ee033ed525604c5ca4985d855fdd2131)
 
-[[Cromossomo ](https://www.notion.so/Cromossomo-fcb5dc6c47d440e19ed0b5aca92119cf) ](https://www.notion.so/Cromossomo-fcb5dc6c47d440e19ed0b5aca92119cf)
+[Cromossomo ](https://www.notion.so/Cromossomo-fcb5dc6c47d440e19ed0b5aca92119cf)
 
-[[Tipos pokemon ](https://www.notion.so/Tipos-pokemon-90cc6afac12349c9bab60c53fe73dd81)](https://www.notion.so/Tipos-pokemon-90cc6afac12349c9bab60c53fe73dd81)
+[Tipos pokemon ](https://www.notion.so/Tipos-pokemon-90cc6afac12349c9bab60c53fe73dd81)
 
-[[Moves](https://www.notion.so/Moves-4f0e7fd0c3644c59920425ef250480ac)](https://www.notion.so/Moves-4f0e7fd0c3644c59920425ef250480ac)
+[Moves](https://www.notion.so/Moves-4f0e7fd0c3644c59920425ef250480ac)
 
-[[Monografia até o momento](https://www.notion.so/Monografia-at-o-momento-02d6a669a49e45f680e93e8feeaa0cb7)](https://www.notion.so/Monografia-at-o-momento-02d6a669a49e45f680e93e8feeaa0cb7)
+[PokeAPI](https://www.notion.so/PokeAPI-0034b727fb784815bf1591080e85f529)
 
-[[PokeAPI](https://www.notion.so/PokeAPI-0034b727fb784815bf1591080e85f529)](https://www.notion.so/PokeAPI-0034b727fb784815bf1591080e85f529)
+[Livros Referências](https://www.notion.so/Livros-Refer-ncias-8ec717bad8f543da8c5aa58018bfa096)
 
-[[Livros Referências](https://www.notion.so/Livros-Refer-ncias-8ec717bad8f543da8c5aa58018bfa096)](https://www.notion.so/Livros-Refer-ncias-8ec717bad8f543da8c5aa58018bfa096)
+[SCRUM](https://www.notion.so/SCRUM-cc2941d8aa424cff80f77aff11b66b64)
 
-[[SCRUM](https://www.notion.so/SCRUM-cc2941d8aa424cff80f77aff11b66b64)](https://www.notion.so/SCRUM-cc2941d8aa424cff80f77aff11b66b64)
-
-[[Fitness](https://www.notion.so/Fitness-b993eed0c4f24ec8bbe2d343fa408e31)](https://www.notion.so/Fitness-b993eed0c4f24ec8bbe2d343fa408e31)
+[Fitness](https://www.notion.so/Fitness-b993eed0c4f24ec8bbe2d343fa408e31)
 
 ### O que tem que ser programado?
 
