@@ -80,4 +80,4 @@ Em termos de AG:
 - A pokeAPI usa JSON
 - apartir de comandos a biblioteca pokepy permite manipular o JSON de forma mais simples
 
-[Troca de Emails](https://www.notion.so/Troca-de-Emails-cd42eaa050044d95b72d47b41d19f0c4)](https://www.notion.so/Troca-de-Emails-cd42eaa050044d95b72d47b41d19f0c4)
+[Troca de Emails](https://www.notion.so/Troca-de-Emails-cd42eaa050044d95b72d47b41d19f0c4)
